@@ -1,0 +1,5 @@
+stardraw-anchor v1
+ledger 28feeb25161a295d
+round 3978
+record 1b68273078e2ea6a2d855f0d311214d1acd2f8cdbc87fada8283a00d8c8b8f88
+seal tsa:digicert@1798101300,sectigo@1798101300
